@@ -1,0 +1,23 @@
+# AlgoMentor AI UI
+
+A modern Python desktop UI for a DSA instructor chatbot.
+
+## Run
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+## What is included
+
+- Rich chat layout for a DSA teaching assistant
+- Topic shortcut chips for common interview subjects
+- Difficulty and learning mode selectors
+- Session stats and roadmap progress cards
+- Problem breakdown panel for patterns and strategy
+- Starter mock chatbot behavior so the UI feels interactive immediately
+
+## Next step
+
+Connect your real chatbot in `app.py` by replacing the `_mock_response()` function with your model or backend call.
